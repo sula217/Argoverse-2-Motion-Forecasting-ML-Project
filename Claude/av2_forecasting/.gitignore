@@ -1,0 +1,5 @@
+data/
+results/
+smoke_tmp/
+__pycache__/
+*.npz

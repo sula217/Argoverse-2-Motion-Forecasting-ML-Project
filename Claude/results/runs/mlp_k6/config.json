@@ -1,0 +1,21 @@
+{
+  "model": "mlp",
+  "name": "mlp_k6",
+  "data_dir": "data/processed",
+  "out_dir": "results",
+  "k": 6,
+  "hidden": 128,
+  "epochs": 40,
+  "bs": 128,
+  "lr": 0.001,
+  "wd": 0.0001,
+  "patience": 8,
+  "no_social": false,
+  "no_map": false,
+  "no_aug": false,
+  "seed": 0,
+  "n_params": 215862,
+  "best_val_minFDE_6": 3.3909924030303955,
+  "train_time_s": 52.3,
+  "device": "cuda"
+}

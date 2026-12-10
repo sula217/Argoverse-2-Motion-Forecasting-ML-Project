@@ -1,0 +1,11 @@
+# Dataset (download separately)
+data/
+
+# Large archives / artifacts exceeding GitHub's 100 MB limit
+*.zip
+**/random_forest.joblib
+*.npz
+
+# Python
+__pycache__/
+.ipynb_checkpoints/

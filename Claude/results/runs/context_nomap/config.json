@@ -1,0 +1,21 @@
+{
+  "model": "context",
+  "name": "context_nomap",
+  "data_dir": "data/processed",
+  "out_dir": "results",
+  "k": 6,
+  "hidden": 128,
+  "epochs": 40,
+  "bs": 128,
+  "lr": 0.001,
+  "wd": 0.0001,
+  "patience": 8,
+  "no_social": false,
+  "no_map": true,
+  "no_aug": false,
+  "seed": 0,
+  "n_params": 1016022,
+  "best_val_minFDE_6": 2.8760757446289062,
+  "train_time_s": 362.2,
+  "device": "cuda"
+}
